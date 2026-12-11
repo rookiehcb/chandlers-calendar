@@ -1,0 +1,2 @@
+PySide6-Essentials==6.8.3
+lunar-python==1.4.9

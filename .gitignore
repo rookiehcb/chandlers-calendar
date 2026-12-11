@@ -1,0 +1,7 @@
+__pycache__/
+data/
+Backups/
+.venv/
+.*.calendar.lock
+.*.calendar-restore/
+dist/
